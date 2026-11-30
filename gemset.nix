@@ -161,12 +161,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0456x4wxahdscbld1z2lqr6kamdf06agnhfffl7261zfsvkwf5wi";
+      sha256 = "0qnyv445xndwiks86azzq22pih1b3nlx5q6nbbb1vw5d070bj4sy";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "2.9.2";
+    version = "2.10.0";
   };
   annotaterb = {
     dependencies = ["activerecord" "activesupport"];
@@ -1049,16 +1049,16 @@
     version = "1.9.0";
   };
   public_suffix = {
-    groups = ["default" "development" "test"];
+    groups = ["default" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "08znfv30pxmdkjyihvbjqbvv874dj3nybmmyscl958dy3f7v12qs";
+      sha256 = "1fcxszrshl6qw1jgdfk0yf5yrg34ri8gjacznz9ixrshqqbyjp06";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "7.0.5";
+    version = "7.1.0";
   };
   puma = {
     dependencies = ["nio4r"];

@@ -1049,16 +1049,16 @@
     version = "1.9.0";
   };
   public_suffix = {
-    groups = ["default" "development" "test"];
+    groups = ["default" "test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "08znfv30pxmdkjyihvbjqbvv874dj3nybmmyscl958dy3f7v12qs";
+      sha256 = "1fcxszrshl6qw1jgdfk0yf5yrg34ri8gjacznz9ixrshqqbyjp06";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "7.0.5";
+    version = "7.1.0";
   };
   puma = {
     dependencies = ["nio4r"];
@@ -1778,12 +1778,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "144pbagz5wfm20m1cgjqydfj0364fxq3w6hz8p21v48f4affk23d";
+      sha256 = "1qkp918ifs95yzjxf12fm9ffi7dhj3af8d8bgdv2fiqq7dhz8yal";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "3.40.0";
+    version = "3.42.0";
   };
   websocket = {
     groups = ["default" "test"];

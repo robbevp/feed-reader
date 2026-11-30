@@ -1375,12 +1375,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1xigcyc13kn6lc0gs59m2zw5p7y508bqm1jgacx1rsg88sngwxzx";
+      sha256 = "1126wzrh9i5zi3443pz45v18a9ya8208911gnkx1vqkzs4l5cryb";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "1.92.3";
+    version = "1.93.0";
   };
   rubocop-ast = {
     dependencies = ["ast" "parser" "prism" "racc"];

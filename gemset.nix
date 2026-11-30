@@ -161,12 +161,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0456x4wxahdscbld1z2lqr6kamdf06agnhfffl7261zfsvkwf5wi";
+      sha256 = "0qnyv445xndwiks86azzq22pih1b3nlx5q6nbbb1vw5d070bj4sy";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "2.9.2";
+    version = "2.10.0";
   };
   annotaterb = {
     dependencies = ["activerecord" "activesupport"];

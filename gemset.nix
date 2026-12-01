@@ -935,12 +935,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "025zmkvy49d885lj3rs7si80fhdxwc23w6w0grgc867y7pgbmhfx";
+      sha256 = "0crrsrw3n2z3a7s0ynwbkna5hvkkw7kxjl6b67nmh35c942zkm57";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "43.8.7";
+    version = "43.8.8";
   };
   parallel = {
     groups = ["default" "development"];

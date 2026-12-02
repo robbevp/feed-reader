@@ -1778,12 +1778,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1qkp918ifs95yzjxf12fm9ffi7dhj3af8d8bgdv2fiqq7dhz8yal";
+      sha256 = "0ykfmqca95a8n45jrs3hp109s5rlxgqvl5yf6mc7xcy18kn1ljqk";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "3.42.0";
+    version = "4.0.0";
   };
   websocket = {
     groups = ["default" "test"];

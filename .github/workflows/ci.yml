@@ -16,7 +16,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
-      - uses: NixOS/nix-installer-action@v1.0.0
+      - uses: NixOS/nix-installer-action@v1.1.0
         with:
           extra-conf: |
             access-tokens = github.com=${{ secrets.GITHUB_TOKEN }}
@@ -47,7 +47,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
-      - uses: NixOS/nix-installer-action@v1.0.0
+      - uses: NixOS/nix-installer-action@v1.1.0
         with:
           extra-conf: |
             access-tokens = github.com=${{ secrets.GITHUB_TOKEN }}
@@ -69,7 +69,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
-      - uses: NixOS/nix-installer-action@v1.0.0
+      - uses: NixOS/nix-installer-action@v1.1.0
         with:
           extra-conf: |
             access-tokens = github.com=${{ secrets.GITHUB_TOKEN }}
@@ -91,7 +91,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
-      - uses: NixOS/nix-installer-action@v1.0.0
+      - uses: NixOS/nix-installer-action@v1.1.0
         with:
           extra-conf: |
             access-tokens = github.com=${{ secrets.GITHUB_TOKEN }}
@@ -110,7 +110,7 @@ jobs:
       RAILS_ENV: "test"
     steps:
       - uses: actions/checkout@v7
-      - uses: NixOS/nix-installer-action@v1.0.0
+      - uses: NixOS/nix-installer-action@v1.1.0
         with:
           extra-conf: |
             access-tokens = github.com=${{ secrets.GITHUB_TOKEN }}

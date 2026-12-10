@@ -347,12 +347,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1zjfw8xs3zlqaa07s4m500x84i6437l9r9mk4dwqx7y5lb3la0bs";
+      sha256 = "0p11m8dwdw5vckkw1gkx7rfh3lf0hgkxs25gyfml4b8bdcjd8fax";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "1.0.8";
+    version = "1.0.9";
   };
   date = {
     groups = ["default" "development" "production" "test"];
@@ -404,12 +404,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0wrkl7yiix268s2md1h6wh91311w95ikd8fy8m5gx589npyxc00b";
+      sha256 = "06315ss5q40233kalvl1hphah4ajvi8w1k63k4ag8fppls350mpr";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "2.2.3";
+    version = "2.3.0";
   };
   dry-cli = {
     groups = ["default"];
@@ -566,12 +566,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "09zl0rkskfq0cwfrk9ypjvflvzanfg3xbhh1slaa1myry7xi4zq3";
+      sha256 = "18z45lcmpsv2sgsk22gcm90y6zliv0r11drq9axgwr875yqxsf1b";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "1.4.0";
+    version = "1.5.0";
   };
   good_job = {
     dependencies = ["activejob" "activerecord" "concurrent-ruby" "fugit" "railties" "thor"];
@@ -579,12 +579,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0jiqgbgjxwf6564lix66j3bpi3x1dw3bnl0c4yx1pc4gg2yaq193";
+      sha256 = "1rp144q1li56ryr46q73rz10pj7s9zl2x3n23yax6d2nlzs78lx6";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "4.24.1";
+    version = "4.24.2";
   };
   hashdiff = {
     groups = ["default" "test"];

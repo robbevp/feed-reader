@@ -392,12 +392,12 @@
     }];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1djjx5332d1hdh9s782dyr0f9d4fr9rllzdcz2k0f8lz2730l2rf";
+      sha256 = "155q07qbrzxxiwa8wdzz25iifqynxdpylzq850mz188i327ln4lg";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "1.11.1";
+    version = "1.11.2";
   };
   drb = {
     groups = ["default" "development" "production" "test"];
@@ -438,12 +438,12 @@
     }];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "14pfj6zn0p1hxj6s6s0r7d424wap8zl9zxf89nj79y8fbg16vjn5";
+      sha256 = "0yq3a3ryyfcyy6mcvylsza7bjycfpd08z8dlkr8kckx8gndhdcr3";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "6.0.7";
+    version = "6.1.0";
   };
   erb_lint = {
     dependencies = ["activesupport" "better_html" "parser" "rainbow" "rubocop" "smart_properties"];
@@ -651,12 +651,12 @@
     }];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1m8lcj26n7qchw21iaafk96mzsqj8b6kjnr455k430269jzrppc3";
+      sha256 = "1hdrwkqiw0ajligk4fkc5p9xsyy7rkcmmbm5s1n6ddiacbhsxx0x";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "0.9.5";
+    version = "0.9.6";
   };
   irb = {
     dependencies = ["pp" "prism" "rdoc" "reline"];
@@ -1292,12 +1292,12 @@
     }];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0x067q8cdam4kv5dc09iq2nzca8qm2kdl0dr22gc0ny0vj3bixsi";
+      sha256 = "1q4y9knjhgklkhrv30xy8b55c25ifdbm8izw3wjrjddi20xvklmq";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "4.2.0";
+    version = "4.3.0";
   };
   rdoc = {
     dependencies = ["erb" "prism" "rbs" "tsort"];
@@ -1350,12 +1350,12 @@
     }];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0gaq2lc463ap1srz7y5kh2p4dxazs7vjrpiby58d9yfvan72s0av";
+      sha256 = "0dwqym8mi71m5dc16v593grn11fywjvy5dx6nzgr5dhwanbqfy10";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "0.7.0";
+    version = "0.8.0";
   };
   rexml = {
     groups = ["default" "test"];

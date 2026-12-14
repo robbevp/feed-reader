@@ -1502,12 +1502,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "08g1sfv1s8vs9yaz27vjpmgihcycx9nm3wq6j29plabmvaa95hb5";
+      sha256 = "17jyr03d0j1vy15dfp6bg048g05w85pywanz1q62jal2k3va0fj8";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "3.7.0";
+    version = "3.7.1";
   };
   sax-machine = {
     groups = ["default"];
@@ -1539,12 +1539,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0zcgd539qgf8khsl97w4mlprymg4srgfyxnrv6w0sd2xnf2hkmq5";
+      sha256 = "093iyi1brnxnabh0abwwbqpfy2y8j1q0fm77n0sgn1lfhvyb6vma";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "4.54.0";
+    version = "4.55.0";
   };
   sentry-rails = {
     dependencies = ["railties" "sentry-ruby"];

@@ -1141,12 +1141,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1q822cwrs4khc4l4jgc6dsnvw7iz46rgchqam2dqs759gw4bmicr";
+      sha256 = "1xybhh6wx3218njiyk9dvk1b3xg55g9ll71866qj58a7blr4kh86";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "5.0.0";
+    version = "5.0.2";
   };
   rack-proxy = {
     dependencies = ["rack"];

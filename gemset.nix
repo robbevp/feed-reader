@@ -528,12 +528,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0zg24gm74wigmrdssn4zjff3a0bz9393layvzvi50m7c50vdsiyk";
+      sha256 = "0hz76rk9kkj9lapd9n1dkf6n6w4wn3b4cwz8iqbinjf49mddybx5";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "4.0.4";
+    version = "4.1.0";
   };
   ffi = {
     groups = ["default"];

@@ -260,12 +260,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1drb6a74qfzdilyjfx6vhcmps4mj15h14zmw4k9y7xbbvbf4kmzh";
+      sha256 = "0pj040wjzqzrjhd4kjabfkfq8mvdw81s8vc9ngw2m0r0xinf8v7k";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "1.26.2";
+    version = "1.27.0";
   };
   brakeman = {
     dependencies = ["racc"];
@@ -845,12 +845,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0cyzl8cshfjkvhm980aak1fp5czli9zjqpfrx3k4g42z3dvfrvyz";
+      sha256 = "03ij4gqm541qcszx5vrhlbkxi41b6kww5wcb3nzp5cnj12xb9sn7";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "1.8.7";
+    version = "1.8.8";
   };
   mutex_m = {
     groups = ["default"];

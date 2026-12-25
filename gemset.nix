@@ -603,12 +603,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0vard3ahmmgvjwklywh9bmnjslvj2yh5mmfy8y04lg0gfk8jxc9c";
+      sha256 = "0pgm3h24w0gdg87f9hwvqi354y7l44c0h5k6wqflidwig6mw91rw";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "2.0.0";
+    version = "2.0.1";
   };
   i18n = {
     dependencies = ["concurrent-ruby"];
@@ -1374,12 +1374,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0p2mch9514j4m2vn67b0f8k5adwbjk52s3ydaxdlxs626s12wgfn";
+      sha256 = "046mc6rdj80k9zsfhx3yxqmfyvw07iqxll6rynlvic29301wf05s";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "3.5.0";
+    version = "3.5.3";
   };
   rubocop = {
     dependencies = ["json" "language_server-protocol" "lint_roller" "parallel" "parser" "rainbow" "regexp_parser" "rubocop-ast" "ruby-progressbar" "unicode-display_width"];
@@ -1790,12 +1790,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1gwlbsnjdwjfk6cj5wm69nzmw7vgih3izaz6rkh4vh8xgzkd3ak6";
+      sha256 = "0wkyc104kbfmxpd9snc2vygynjcah0ps46vsj6cklgb4bp6yzwnx";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "5.1.1";
+    version = "6.0.0";
   };
   websocket = {
     groups = ["default" "test"];

@@ -392,12 +392,12 @@
     }];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1ab10j573a5jwqryjz1c9qx1s5fmjixb5jcqvxqmqwcxijsq4rxp";
+      sha256 = "0sqnx8p5g81rf791aiv5ldsfk77mq037j5qw0b6rii5fn03chmbg";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "1.13.1";
+    version = "1.13.2";
   };
   diff-lcs = {
     groups = ["default" "test"];

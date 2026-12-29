@@ -260,12 +260,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0pj040wjzqzrjhd4kjabfkfq8mvdw81s8vc9ngw2m0r0xinf8v7k";
+      sha256 = "0xj6rqdp1agjyrdxcs5y5jmdvaq9jgna4d8h8zlhlgzcgjqakf7d";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "1.27.0";
+    version = "1.27.1";
   };
   brakeman = {
     dependencies = ["racc"];

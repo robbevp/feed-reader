@@ -416,12 +416,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "06315ss5q40233kalvl1hphah4ajvi8w1k63k4ag8fppls350mpr";
+      sha256 = "1vqqwc4q38dwjpx57kxcsri5gmbvd4q1vdp5mkmkw2jwqbfkbi8l";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "2.3.0";
+    version = "2.3.2";
   };
   dry-cli = {
     groups = ["default"];
@@ -591,12 +591,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1rp144q1li56ryr46q73rz10pj7s9zl2x3n23yax6d2nlzs78lx6";
+      sha256 = "1k0cnkibvvr7nzwa93ms7v44nmmspzzz3g5xaw296p0kl6h1fc4d";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "4.24.2";
+    version = "4.24.3";
   };
   hashdiff = {
     groups = ["default" "test"];
@@ -934,12 +934,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1f4jz6yhzj7i8gl2zif4pld2plxalkf6pcbp4y3qzcacql3lbsdb";
+      sha256 = "17pakaajbdf0i17k8kaypjjz7kdig82bz7av0nxz57apfygxzybv";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "1.19.7";
+    version = "1.20.0";
   };
   pagy = {
     dependencies = ["json" "uri" "yaml"];
@@ -1864,11 +1864,11 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1rcjpgyzmdxp8rdw466156fmr588k9q1wg8j42g0dkk7hid1519c";
+      sha256 = "1ll14qxnnhnv2f1gdry8cs3a861a2a53v18p9dckzqk1hgzvc07l";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "2.8.3";
+    version = "2.8.4";
   };
 }

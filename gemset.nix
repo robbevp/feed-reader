@@ -628,12 +628,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0x2zgln5zf9j2fwmsq0k2dc449k8pmrbdhg8nh505vyzc62x2ig9";
+      sha256 = "1ic17awl5pig339s3cr950pqwj5i3m9cmv4hbfw0ghzwal0q2s4s";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "2.3.1";
+    version = "2.3.2";
   };
   inline_svg = {
     dependencies = ["activesupport" "nokogiri"];

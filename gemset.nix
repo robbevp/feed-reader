@@ -958,12 +958,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0vvs2sar7wnw70j1jc1kv1k23m5grc0ci3bbrcf6mkh18683wnpp";
+      sha256 = "1jibadlm6r5z9x0cdgs6qca2wx5qr8v1z7sra0p5dzxdblplvv1w";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "2.3.0";
+    version = "2.3.1";
   };
   parser = {
     dependencies = ["ast" "racc"];
@@ -1338,12 +1338,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "0fwarpnqm6b0vy4yx3mhrx12zi0v435d0ywm8q4z1rjp9y0lf18x";
+      sha256 = "0xn40ikx91cqk7975wyh5j76q7d5rgmq4rjjyiwxdj34n7cadrb0";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "2.13.4";
+    version = "2.14.0";
   };
   reline = {
     dependencies = ["io-console"];
@@ -1412,12 +1412,12 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "09klxsc5ql8dry18cyr7p9ah8i40rizb0w761jhchc2a2c0gwny1";
+      sha256 = "1bq6sbipqc8vxx2prh2y1a74vl4wmifzgcs01685cw803i0i6p31";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "0.41.0";
+    version = "0.42.0";
   };
   rubocop-performance = {
     dependencies = ["lint_roller" "rubocop" "rubocop-ast"];

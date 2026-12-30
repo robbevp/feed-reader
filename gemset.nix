@@ -1572,16 +1572,17 @@
     version = "7.3.0";
   };
   simplecov = {
+    dependencies = ["prism"];
     groups = ["test"];
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "09x4lf0sz1f6mpdj40dr631bp472n9c51xl4rh5mhss25m050ix2";
+      sha256 = "1x3b6w96bhn97zak5h8igk00f3qcfhigczhjm9ps5wy58dva0yqi";
       target = "ruby";
       type = "gem";
     };
     targets = [];
-    version = "1.3.3";
+    version = "1.4.0";
   };
   simplecov-cobertura = {
     dependencies = ["rexml" "simplecov"];
